@@ -1,0 +1,111 @@
+/* Main container */
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f4f8;
+}
+
+/* Box style */
+.box {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 300px;
+}
+
+/* Counter display */
+.counter {
+    text-align: center;
+}
+
+.counter p {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.counter span {
+    font-weight: bold;
+    font-size: 1.8rem;
+    color: #3498db;
+}
+
+/* Buttons style */
+.btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.increment {
+    background-color: #27ae60;
+    color: #fff;
+}
+
+.increment:hover {
+    background-color: #2ecc71;
+}
+
+.decrement {
+    background-color: #c0392b;
+    color: #fff;
+}
+
+.decrement:hover {
+    background-color: #e74c3c;
+}
+
+.submit {
+    background-color: #2980b9;
+    color: #fff;
+}
+
+.submit:hover {
+    background-color: #3498db;
+}
+
+.reset {
+    background-color: #8e44ad;
+    color: #fff;
+}
+
+.reset:hover {
+    background-color: #9b59b6;
+}
+
+/* Input section styling */
+.input-section {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.input-box {
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #2980b9;
+    border-radius: 5px;
+    flex-grow: 1;
+}
+
+.input-box:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+/* Reset button section */
+.reset-section {
+    width: 100%;
+    text-align: center;
+}
